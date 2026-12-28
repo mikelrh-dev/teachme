@@ -2,7 +2,7 @@
 
 > **Nota:** Este archivo es la fuente de verdad del schema del vault de estudio. SKILL.md ordena leerlo completo antes de generar un vault; si hay divergencia con cualquier resumen en SKILL.md, gana este archivo.
 
-## Estructura del vault (schema observado en ai-for-beginnersVault — NO modificar ese vault, solo imitarlo)
+## Estructura del vault
 
 ```
 <vault>/
@@ -32,7 +32,7 @@
 ```yaml
 ---
 title: <Título legible>
-course: <Curso fijo, ej. AI for Beginners>
+course: <Curso fijo>
 block: <B1 — Nombre del bloque>
 node: <N1 / B2.1 / ...>
 status: en-curso | consolidado
@@ -134,7 +134,7 @@ flowchart LR
 - [ ] En curso | [x] Consolidado (quiz x/y, YYYY-MM-DD)
 ```
 
-## Reglas de cross-referencing (estilo del vault ejemplo)
+## Reglas de cross-referencing
 
 1. Wikilinks SIEMPRE sin ruta ni extensión: `[[01-neurona-y-evidencia]]`, nunca `[[01-Fundamentos-NN/01-neurona-y-evidencia]]`.
 2. Esquema → teoría con banner fijo: `> Nota de repaso rápido. Teoría completa: [[<teoria>]]`.
