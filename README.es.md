@@ -128,7 +128,7 @@ teachme/
 └── CHANGELOG.md          ← Historial de versiones
 ```
 
-Toda la skill vive en `SKILL.md`. El directorio `templates/` contiene extractos de schema que la skill referencia. Otros archivos en este repo (`hash-vault/`, `visuals/`, `LEARNING_LOG.md`, `.atl/`) son ejemplos y tooling — no forman parte de la skill instalable.
+Toda la skill vive en `SKILL.md`. El directorio `templates/` contiene extractos de schema que la skill referencia. Los artefactos de aprendizaje generados (`hash-vault/`, `visuals/`, `LEARNING_LOG.md`) son salida ignorada por git — no forman parte de la skill instalable.
 
 ## Desinstalación
 
