@@ -1,8 +1,8 @@
 # vault-schema.md — Schema del vault de Obsidian
 
-> **Nota:** Este archivo es un extracto fiel de `SKILL.md` (sección «Estructura del vault» hasta «Proceso de creación»). La fuente de verdad es SKILL.md; si hay divergencia, gana SKILL.md.
+> **Nota:** Este archivo es la fuente de verdad del schema del vault de estudio. SKILL.md ordena leerlo completo antes de generar un vault; si hay divergencia con cualquier resumen en SKILL.md, gana este archivo.
 
-## Estructura del vault
+## Estructura del vault (schema observado en ai-for-beginnersVault — NO modificar ese vault, solo imitarlo)
 
 ```
 <vault>/

@@ -1,6 +1,6 @@
 # esquema-schema.md — Schema compacto del esquema rápido de repaso
 
-> **Nota:** Este archivo es un extracto fiel de `SKILL.md` (sección «Esquema rápido de repaso»). La fuente de verdad es SKILL.md; si hay divergencia, gana SKILL.md.
+> **Nota:** Este archivo es la fuente de verdad del esquema rápido de repaso. SKILL.md ordena leerlo completo antes de generarlo; si hay divergencia con cualquier resumen en SKILL.md, gana este archivo.
 
 Un solo archivo `<tema>-esquema.md` (~60 líneas) que compila lo esencial de la
 sesión. **Recomendado para temas cortos (1–3 bloques).**
